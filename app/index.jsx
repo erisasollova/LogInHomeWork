@@ -77,7 +77,7 @@ const Login = () => {
     } catch (e) {
       if (e.code === 'auth/unauthorized-domain') {
         setError(
-          '❌ Unauthorized domain. Add the domain to your Firebase console authorized domains.'
+          'Unauthorized domain. Add the domain to your Firebase console authorized domains.'
         );
       } else {
         setError(e.message || 'Google sign-in failed');
